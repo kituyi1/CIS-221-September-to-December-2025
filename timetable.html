@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IT Year 2 Timetable</title>
+  <style>
+    :root{
+      --green:#2e8b3a; /* header green */
+      --border:#cfcfcf;
+      --muted:#666;
+      --table-width:820px;
+      --font-sans: "Helvetica Neue", Arial, sans-serif;
+    }
+
+    body{
+      font-family: var(--font-sans);
+      background: #ffffff;
+      margin: 28px 12px;
+      color:#222;
+      display:flex;
+      justify-content:center;
+    }
+
+    .container{
+      width: 100%;
+      max-width: var(--table-width);
+    }
+
+    .title-row{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      margin: 6px 0 14px;
+    }
+
+    .title-row .square{
+      width:14px;
+      height:14px;
+      background:#111;
+      display:inline-block;
+      border-radius:2px;
+    }
+
+    h1{
+      font-size:20px;
+      margin:0;
+      font-weight:700;
+      letter-spacing:0.2px;
+    }
+
+    .timetable{
+      border-collapse: collapse;
+      width:100%;
+      box-shadow: 0 1px 0 rgba(0,0,0,0.04);
+      border:1px solid var(--border);
+      font-size:14px;
+    }
+
+    .timetable thead th{
+      background: linear-gradient(180deg,var(--green), #2aa23a 60%);
+      color:#fff;
+      padding:12px 14px;
+      text-align:left;
+      border-right:1px solid rgba(255,255,255,0.12);
+      font-weight:700;
+    }
+
+    .timetable thead th:last-child{ border-right: none; text-align:center; }
+
+    .timetable tbody td{
+      padding:10px 12px;
+      border-top:1px solid var(--border);
+      border-right:1px solid var(--border);
+      vertical-align:middle;
+    }
+
+    .timetable tbody td:last-child{ border-right:none; text-align:center; }
+
+    .day-col{ width:16%; font-weight:600; }
+    .time-col{ width:28%; color:var(--muted); }
+    .unit-col{ width:36%; text-align:center; font-weight:600; }
+    .venue-col{ width:20%; text-align:center; color:var(--muted); }
+
+    /* subtle zebra for readability */
+    .timetable tbody tr:nth-child(even){ background:#fbfbfb; }
+
+    /* responsive */
+    @media (max-width:720px){
+      .container{ padding:0 12px; }
+      .timetable thead th{ font-size:13px; padding:10px; }
+      .timetable tbody td{ font-size:13px; padding:8px; }
+      .title-row h1{ font-size:18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <div class="title-row" aria-hidden="false">
+      <span class="square" aria-hidden="true"></span>
+      <h1>IT Year 2 Timetable</h1>
+    </div>
+
+    <table class="timetable" role="table" aria-label="IT Year 2 Timetable">
+      <thead>
+        <tr>
+          <th scope="col">Day</th>
+          <th scope="col">Time</th>
+          <th scope="col">Unit</th>
+          <th scope="col">Venue</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td class="day-col">Monday</td>
+          <td class="time-col">12:30 – 2:30</td>
+          <td class="unit-col">CIR 205</td>
+          <td class="venue-col">Lab 5</td>
+        </tr>
+
+        <tr>
+          <td class="day-col">Tuesday</td>
+          <td class="time-col">9:00 – 12:00</td>
+          <td class="unit-col">CIR 209</td>
+          <td class="venue-col">TB1</td>
+        </tr>
+
+        <tr>
+          <td class="day-col">Tuesday</td>
+          <td class="time-col">2:00 – 5:00</td>
+          <td class="unit-col">MMA 102 (Calculus)</td>
+          <td class="venue-col">Amph 2</td>
+        </tr>
+
+        <tr>
+          <td class="day-col">Wednesday</td>
+          <td class="time-col">8:00 – 11:00</td>
+          <td class="unit-col">CIT 211</td>
+          <td class="venue-col">NL 13</td>
+        </tr>
+
+        <tr>
+          <td class="day-col">Wednesday</td>
+          <td class="time-col">2:00 – 5:00</td>
+          <td class="unit-col">CIT 211 (Lab Work)</td>
+          <td class="venue-col">Labs</td>
+        </tr>
+
+        <tr>
+          <td class="day-col">Thursday</td>
+          <td class="time-col">9:00 – 12:00</td>
+          <td class="unit-col">CIM 207</td>
+          <td class="venue-col">NL 10</td>
+        </tr>
+
+        <tr>
+          <td class="day-col">Thursday</td>
+          <td class="time-col">2:00 – 5:00</td>
+          <td class="unit-col">CIR 201</td>
+          <td class="venue-col">Amph 2</td>
+        </tr>
+
+        <tr>
+          <td class="day-col">Friday</td>
+          <td class="time-col">7:00 – 9:00</td>
+          <td class="unit-col">CIR 203</td>
+          <td class="venue-col">TB2</td>
+        </tr>
+
+        <tr>
+          <td class="day-col">Friday</td>
+          <td class="time-col">9:00 – 12:00</td>
+          <td class="unit-col">CIS 221</td>
+          <td class="venue-col">Lab 5</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
